@@ -1,0 +1,9 @@
+{
+  "name": "nuvio-torbox-live",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Stremio-compatible live TV catalog addon for licensed M3U playlists",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}
